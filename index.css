@@ -1,0 +1,42 @@
+body{
+     font-family:arial,sans-serif ;
+     margin:0;
+     background-color:rgba(7, 78, 57, 0.925);
+}
+header{
+    background-color:rgba(15, 15, 15, 0.925);
+    color: aquamarine;
+    text-align: center;
+    padding: 20px;
+}
+section{
+    background-color: rgba(163, 163, 165, 0.925);
+    margin:20px;
+    padding:20px;
+    border-radius: 5px;
+}
+h2{
+    color: aquamarine;
+}
+ul{
+    padding-left: 20px;
+}
+.project{
+    border:1px solid#ddd;
+    padding:10px;
+    margin-top: 10px;
+}
+.profile-pic{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit:cover;
+    display: block;
+    margin: 0 auto 10px;
+}
+footer{
+    background-color: rgb(202, 187, 216);
+    color: rgb(8, 8, 7);
+    text-align: center;
+    padding:10px;
+}
